@@ -1,0 +1,21 @@
+# Local source materials and scratch output
+materials/
+workbench/
+output/
+local_private/
+
+# Keep public-ready generated assets under assets/
+!assets/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Runtime/cache
+node_modules/
+.cache/
+tmp/
+*.log
